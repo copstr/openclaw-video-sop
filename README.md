@@ -12,7 +12,6 @@
 |------|------|
 | [SOP.md](SOP.md) | 完整标准操作流程（详细版） |
 | [QUICK-REF.md](QUICK-REF.md) | 快速参考卡（可打印） |
-| [FEISHU-CRM-SOP.md](FEISHU-CRM-SOP.md) | 飞书群 CRM 自动化系统 SOP |
 | [examples/](examples/) | 实战项目参考 |
 
 ---
